@@ -1,0 +1,537 @@
+<?xml version="1.0"?>
+<Ontology xmlns="http://www.w3.org/2002/07/owl#"
+     xml:base="http://example.org/minecraft"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     ontologyIRI="http://example.org/minecraft">
+    <Prefix name="" IRI="http://example.org/minecraft#"/>
+    <Prefix name="owl" IRI="http://www.w3.org/2002/07/owl#"/>
+    <Prefix name="rdf" IRI="http://www.w3.org/1999/02/22-rdf-syntax-ns#"/>
+    <Prefix name="xml" IRI="http://www.w3.org/XML/1998/namespace"/>
+    <Prefix name="xsd" IRI="http://www.w3.org/2001/XMLSchema#"/>
+    <Prefix name="rdfs" IRI="http://www.w3.org/2000/01/rdf-schema#"/>
+    <Declaration>
+        <Class IRI="#Игрок"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Квест"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Локация"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Моб"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Персонаж"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Предмет"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#владеет"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#квест_проходит_в"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#может_выполнить"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#находится_в"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#под_угрозой_от"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#требует_предмет"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#выполнен"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#здоровье"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#опасность_локации"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#опасный"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#прочность"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#уровень"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Крипер"/>
+    </Declaration>
+    <Declaration>
+        <AnnotationProperty IRI="http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Алекс"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Алмаз"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Каменный_век"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Зомби"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Нижний_мир"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Алмазы"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Алмазная_кирка"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Стив"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Булыжник"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Верхний_мир"/>
+    </Declaration>
+    <SubClassOf>
+        <Class IRI="#Игрок"/>
+        <Class IRI="#Персонаж"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Моб"/>
+        <Class IRI="#Персонаж"/>
+    </SubClassOf>
+    <DisjointClasses>
+        <Class IRI="#Игрок"/>
+        <Class IRI="#Моб"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#Квест"/>
+        <Class IRI="#Локация"/>
+        <Class IRI="#Персонаж"/>
+        <Class IRI="#Предмет"/>
+    </DisjointClasses>
+    <ClassAssertion>
+        <Class IRI="#Игрок"/>
+        <NamedIndividual IRI="#Алекс"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Персонаж"/>
+        <NamedIndividual IRI="#Алекс"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Предмет"/>
+        <NamedIndividual IRI="#Алмаз"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Предмет"/>
+        <NamedIndividual IRI="#Алмазная_кирка"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Квест"/>
+        <NamedIndividual IRI="#Алмазы"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Предмет"/>
+        <NamedIndividual IRI="#Булыжник"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Локация"/>
+        <NamedIndividual IRI="#Верхний_мир"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Моб"/>
+        <NamedIndividual IRI="#Зомби"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Персонаж"/>
+        <NamedIndividual IRI="#Зомби"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Квест"/>
+        <NamedIndividual IRI="#Каменный_век"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Моб"/>
+        <NamedIndividual IRI="#Крипер"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Персонаж"/>
+        <NamedIndividual IRI="#Крипер"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Локация"/>
+        <NamedIndividual IRI="#Нижний_мир"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Игрок"/>
+        <NamedIndividual IRI="#Стив"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Персонаж"/>
+        <NamedIndividual IRI="#Стив"/>
+    </ClassAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#владеет"/>
+        <NamedIndividual IRI="#Алекс"/>
+        <NamedIndividual IRI="#Булыжник"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#может_выполнить"/>
+        <NamedIndividual IRI="#Алекс"/>
+        <NamedIndividual IRI="#Каменный_век"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#находится_в"/>
+        <NamedIndividual IRI="#Алекс"/>
+        <NamedIndividual IRI="#Нижний_мир"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#под_угрозой_от"/>
+        <NamedIndividual IRI="#Алекс"/>
+        <NamedIndividual IRI="#Зомби"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#квест_проходит_в"/>
+        <NamedIndividual IRI="#Алмазы"/>
+        <NamedIndividual IRI="#Верхний_мир"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#требует_предмет"/>
+        <NamedIndividual IRI="#Алмазы"/>
+        <NamedIndividual IRI="#Алмаз"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#находится_в"/>
+        <NamedIndividual IRI="#Зомби"/>
+        <NamedIndividual IRI="#Нижний_мир"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#квест_проходит_в"/>
+        <NamedIndividual IRI="#Каменный_век"/>
+        <NamedIndividual IRI="#Верхний_мир"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#требует_предмет"/>
+        <NamedIndividual IRI="#Каменный_век"/>
+        <NamedIndividual IRI="#Булыжник"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#находится_в"/>
+        <NamedIndividual IRI="#Крипер"/>
+        <NamedIndividual IRI="#Верхний_мир"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#владеет"/>
+        <NamedIndividual IRI="#Стив"/>
+        <NamedIndividual IRI="#Алмаз"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#владеет"/>
+        <NamedIndividual IRI="#Стив"/>
+        <NamedIndividual IRI="#Алмазная_кирка"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#может_выполнить"/>
+        <NamedIndividual IRI="#Стив"/>
+        <NamedIndividual IRI="#Алмазы"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#находится_в"/>
+        <NamedIndividual IRI="#Стив"/>
+        <NamedIndividual IRI="#Верхний_мир"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#под_угрозой_от"/>
+        <NamedIndividual IRI="#Стив"/>
+        <NamedIndividual IRI="#Крипер"/>
+    </ObjectPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#здоровье"/>
+        <NamedIndividual IRI="#Алекс"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">20</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#уровень"/>
+        <NamedIndividual IRI="#Алекс"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">3</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#прочность"/>
+        <NamedIndividual IRI="#Алмаз"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">0</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#прочность"/>
+        <NamedIndividual IRI="#Алмазная_кирка"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">1561</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#выполнен"/>
+        <NamedIndividual IRI="#Алмазы"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">false</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#прочность"/>
+        <NamedIndividual IRI="#Булыжник"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">0</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#опасность_локации"/>
+        <NamedIndividual IRI="#Верхний_мир"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">false</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#здоровье"/>
+        <NamedIndividual IRI="#Зомби"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">20</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#опасный"/>
+        <NamedIndividual IRI="#Зомби"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">true</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#выполнен"/>
+        <NamedIndividual IRI="#Каменный_век"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">false</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#здоровье"/>
+        <NamedIndividual IRI="#Крипер"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">20</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#опасный"/>
+        <NamedIndividual IRI="#Крипер"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">false</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#опасность_локации"/>
+        <NamedIndividual IRI="#Нижний_мир"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">true</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#здоровье"/>
+        <NamedIndividual IRI="#Стив"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">20</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#уровень"/>
+        <NamedIndividual IRI="#Стив"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">5</Literal>
+    </DataPropertyAssertion>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#владеет"/>
+        <Class IRI="#Персонаж"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#квест_проходит_в"/>
+        <Class IRI="#Квест"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#может_выполнить"/>
+        <Class IRI="#Игрок"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#может_выполнить"/>
+        <Class IRI="#Персонаж"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#находится_в"/>
+        <Class IRI="#Персонаж"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#под_угрозой_от"/>
+        <Class IRI="#Игрок"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#под_угрозой_от"/>
+        <Class IRI="#Персонаж"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#требует_предмет"/>
+        <Class IRI="#Квест"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#владеет"/>
+        <Class IRI="#Предмет"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#квест_проходит_в"/>
+        <Class IRI="#Локация"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#может_выполнить"/>
+        <Class IRI="#Квест"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#находится_в"/>
+        <Class IRI="#Локация"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#под_угрозой_от"/>
+        <Class IRI="#Моб"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#под_угрозой_от"/>
+        <Class IRI="#Персонаж"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#требует_предмет"/>
+        <Class IRI="#Предмет"/>
+    </ObjectPropertyRange>
+    <DataPropertyDomain>
+        <DataProperty IRI="#выполнен"/>
+        <Class IRI="#Квест"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#здоровье"/>
+        <Class IRI="#Персонаж"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#опасность_локации"/>
+        <Class IRI="#Локация"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#опасный"/>
+        <Class IRI="#Моб"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#опасный"/>
+        <Class IRI="#Персонаж"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#прочность"/>
+        <Class IRI="#Предмет"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#уровень"/>
+        <Class IRI="#Игрок"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#уровень"/>
+        <Class IRI="#Персонаж"/>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty IRI="#выполнен"/>
+        <Datatype abbreviatedIRI="xsd:boolean"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#здоровье"/>
+        <Datatype abbreviatedIRI="xsd:integer"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#опасность_локации"/>
+        <Datatype abbreviatedIRI="xsd:boolean"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#опасный"/>
+        <Datatype abbreviatedIRI="xsd:boolean"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#прочность"/>
+        <Datatype abbreviatedIRI="xsd:integer"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#уровень"/>
+        <Datatype abbreviatedIRI="xsd:integer"/>
+    </DataPropertyRange>
+    <DLSafeRule>
+        <Annotation>
+            <AnnotationProperty IRI="http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled"/>
+            <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">true</Literal>
+        </Annotation>
+        <Annotation>
+            <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+            <Literal></Literal>
+        </Annotation>
+        <Annotation>
+            <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+            <Literal>правило 2</Literal>
+        </Annotation>
+        <Body>
+            <ClassAtom>
+                <Class IRI="#Игрок"/>
+                <Variable IRI="#p"/>
+            </ClassAtom>
+            <ObjectPropertyAtom>
+                <ObjectProperty IRI="#находится_в"/>
+                <Variable IRI="#p"/>
+                <Variable IRI="#l"/>
+            </ObjectPropertyAtom>
+            <ClassAtom>
+                <Class IRI="#Моб"/>
+                <Variable IRI="#m"/>
+            </ClassAtom>
+            <ObjectPropertyAtom>
+                <ObjectProperty IRI="#находится_в"/>
+                <Variable IRI="#m"/>
+                <Variable IRI="#l"/>
+            </ObjectPropertyAtom>
+            <DataPropertyAtom>
+                <DataProperty IRI="#опасный"/>
+                <Variable IRI="#m"/>
+                <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">true</Literal>
+            </DataPropertyAtom>
+        </Body>
+        <Head>
+            <ObjectPropertyAtom>
+                <ObjectProperty IRI="#под_угрозой_от"/>
+                <Variable IRI="#p"/>
+                <Variable IRI="#m"/>
+            </ObjectPropertyAtom>
+        </Head>
+    </DLSafeRule>
+    <DLSafeRule>
+        <Annotation>
+            <AnnotationProperty IRI="http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled"/>
+            <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">true</Literal>
+        </Annotation>
+        <Annotation>
+            <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+            <Literal></Literal>
+        </Annotation>
+        <Annotation>
+            <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+            <Literal>правило 1</Literal>
+        </Annotation>
+        <Body>
+            <ClassAtom>
+                <Class IRI="#Игрок"/>
+                <Variable IRI="#p"/>
+            </ClassAtom>
+            <ObjectPropertyAtom>
+                <ObjectProperty IRI="#владеет"/>
+                <Variable IRI="#p"/>
+                <Variable IRI="#i"/>
+            </ObjectPropertyAtom>
+            <ObjectPropertyAtom>
+                <ObjectProperty IRI="#требует_предмет"/>
+                <Variable IRI="#q"/>
+                <Variable IRI="#i"/>
+            </ObjectPropertyAtom>
+        </Body>
+        <Head>
+            <ObjectPropertyAtom>
+                <ObjectProperty IRI="#может_выполнить"/>
+                <Variable IRI="#p"/>
+                <Variable IRI="#q"/>
+            </ObjectPropertyAtom>
+        </Head>
+    </DLSafeRule>
+</Ontology>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+

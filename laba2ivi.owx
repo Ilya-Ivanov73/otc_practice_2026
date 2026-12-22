@@ -1,0 +1,174 @@
+<?xml version="1.0"?>
+<Ontology xmlns="http://www.w3.org/2002/07/owl#"
+     xml:base="http://example.org/minecraft"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     ontologyIRI="http://example.org/minecraft">
+    <Prefix name="" IRI="http://example.org/minecraft#"/>
+    <Prefix name="owl" IRI="http://www.w3.org/2002/07/owl#"/>
+    <Prefix name="rdf" IRI="http://www.w3.org/1999/02/22-rdf-syntax-ns#"/>
+    <Prefix name="xml" IRI="http://www.w3.org/XML/1998/namespace"/>
+    <Prefix name="xsd" IRI="http://www.w3.org/2001/XMLSchema#"/>
+    <Prefix name="rdfs" IRI="http://www.w3.org/2000/01/rdf-schema#"/>
+    <Declaration>
+        <Class IRI="#Игрок"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Квест"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Локация"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Моб"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Персонаж"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Предмет"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#владеет"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#квест_проходит_в"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#находится_в"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#требует_предмет"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Крипер"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Нижний_мир"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Алмаз"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Алмазы"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Алмазная_кирка"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Стив"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Верхний_мир"/>
+    </Declaration>
+    <SubClassOf>
+        <Class IRI="#Игрок"/>
+        <Class IRI="#Персонаж"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Моб"/>
+        <Class IRI="#Персонаж"/>
+    </SubClassOf>
+    <DisjointClasses>
+        <Class IRI="#Игрок"/>
+        <Class IRI="#Моб"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#Квест"/>
+        <Class IRI="#Локация"/>
+        <Class IRI="#Персонаж"/>
+        <Class IRI="#Предмет"/>
+    </DisjointClasses>
+    <ClassAssertion>
+        <Class IRI="#Предмет"/>
+        <NamedIndividual IRI="#Алмаз"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Предмет"/>
+        <NamedIndividual IRI="#Алмазная_кирка"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Квест"/>
+        <NamedIndividual IRI="#Алмазы"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Локация"/>
+        <NamedIndividual IRI="#Верхний_мир"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Моб"/>
+        <NamedIndividual IRI="#Крипер"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Локация"/>
+        <NamedIndividual IRI="#Нижний_мир"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Игрок"/>
+        <NamedIndividual IRI="#Стив"/>
+    </ClassAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#квест_проходит_в"/>
+        <NamedIndividual IRI="#Алмазы"/>
+        <NamedIndividual IRI="#Верхний_мир"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#требует_предмет"/>
+        <NamedIndividual IRI="#Алмазы"/>
+        <NamedIndividual IRI="#Алмаз"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#находится_в"/>
+        <NamedIndividual IRI="#Крипер"/>
+        <NamedIndividual IRI="#Верхний_мир"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#владеет"/>
+        <NamedIndividual IRI="#Стив"/>
+        <NamedIndividual IRI="#Алмазная_кирка"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#находится_в"/>
+        <NamedIndividual IRI="#Стив"/>
+        <NamedIndividual IRI="#Верхний_мир"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#владеет"/>
+        <Class IRI="#Персонаж"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#квест_проходит_в"/>
+        <Class IRI="#Квест"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#находится_в"/>
+        <Class IRI="#Персонаж"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#требует_предмет"/>
+        <Class IRI="#Квест"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#владеет"/>
+        <Class IRI="#Предмет"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#квест_проходит_в"/>
+        <Class IRI="#Локация"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#находится_в"/>
+        <Class IRI="#Локация"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#требует_предмет"/>
+        <Class IRI="#Предмет"/>
+    </ObjectPropertyRange>
+</Ontology>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+
